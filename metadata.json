@@ -1,0 +1,7 @@
+{
+  "name": "CLF (Connexity Location Finder)",
+  "description": "A step-by-step indoor navigation prototype using visual prompts and map-based guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
